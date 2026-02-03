@@ -1,0 +1,28 @@
+# Archivo de ejemplo para terraform.tfvars
+# Copia este archivo a terraform.tfvars y completa con tus valores
+
+# ID de tu proyecto de Google Cloud
+# Lo puedes encontrar en: https://console.cloud.google.com/
+gcp_project_id = "cloud-computing-labs-484114"
+
+# Nombre del bucket (debe ser GLOBALMENTE ÚNICO)
+# Sugerencia: usa tu nombre o iniciales, ej: cc-jct576-book-bucket
+bucket_name = "cc-jct576-book-bucket"
+
+# Región de Google Cloud (opcional, por defecto es us-central1)
+# gcp_region = "us-central1"
+
+# Ubicación del bucket (opcional, por defecto es US)
+# Opciones: US, EU, ASIA, o una región específica
+# bucket_location = "US"
+
+# Clase de almacenamiento (opcional, por defecto es STANDARD)
+# Opciones: STANDARD, NEARLINE, COLDLINE, ARCHIVE
+# storage_class = "STANDARD"
+
+# Ruta a las imágenes (opcional, por defecto es ./images)
+# images_path = "./images"
+
+# Ruta al archivo de credenciales (opcional, por defecto es ./gcp-identity.json)
+# gcp_credentials_file = "./gcp-identity.json"
+

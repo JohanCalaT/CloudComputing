@@ -1,0 +1,44 @@
+# Terraform files
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+.terraform/
+.terraform.lock.hcl
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# Archivos de variables con datos sensibles
+terraform.tfvars
+*.auto.tfvars
+*.auto.tfvars.json
+
+# Credenciales de Google Cloud
+gcp-identity.json
+*.json
+!gcp-identity.json.example
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# Logs
+*.log
+
+# Archivos temporales
+*.tmp
+*.bak
+

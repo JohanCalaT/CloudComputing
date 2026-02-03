@@ -1,0 +1,64 @@
+# Archivos de credenciales y secretos
+**/gcp-identity.json
+**/*.json
+!**/*.json.example
+**/terraform.tfvars
+**/*.auto.tfvars
+**/*.auto.tfvars.json
+
+# Terraform
+**/.terraform/
+**/.terraform.lock.hcl
+**/*.tfstate
+**/*.tfstate.*
+**/*.tfstate.backup
+**/crash.log
+**/crash.*.log
+**/override.tf
+**/override.tf.json
+**/*_override.tf
+**/*_override.tf.json
+**/.terraformrc
+**/terraform.rc
+**/tfplan
+
+# Logs
+*.log
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+desktop.ini
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+*.code-workspace
+
+# Archivos temporales
+*.tmp
+*.bak
+*.cache
+
+# Node modules (si usas Node.js)
+node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# Archivos de build
+build/
+dist/
+*.egg-info/
+
